@@ -11,7 +11,10 @@
 						{
 							"Set": {
 								"type": "ZRuntimeResourceID",
-								"value": { "resource": "0094D7A754C5B22A", "type": "normal" }
+								"value": {
+									"resource": "0094D7A754C5B22A",
+									"type": "normal"
+								}
 							}
 						},
 						false
@@ -28,7 +31,10 @@
 						{
 							"Set": {
 								"type": "ZRuntimeResourceID",
-								"value": { "resource": "003C7E4E60E94612", "type": "normal" }
+								"value": {
+									"resource": "003C7E4E60E94612",
+									"type": "normal"
+								}
 							}
 						},
 						false

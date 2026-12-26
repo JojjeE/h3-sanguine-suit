@@ -2,7 +2,12 @@
 	"factory": "00EF9DB22DE35D85",
 	"blueprint": "00E910C0F204AFA4",
 	"patch": [
-		{ "PatchEntity": ["a080a4889f42c006", { "SetName": "Gloves_Leather" }] },
+		{
+			"PatchEntity": [
+				"a080a4889f42c006",
+				{ "SetName": "Gloves_Leather" }
+			]
+		},
 		{
 			"PatchEntity": [
 				"a080a4889f42c006",
@@ -19,8 +24,18 @@
 				}
 			]
 		},
-		{ "PatchEntity": ["a080a4889f42c006", { "RemoveProperty": "Texture2D_03" }] },
-		{ "PatchEntity": ["a080a4889f42c006", { "RemoveProperty": "ConstantVector1D_01_Value" }] }
+		{
+			"PatchEntity": [
+				"a080a4889f42c006",
+				{ "RemoveProperty": "Texture2D_03" }
+			]
+		},
+		{
+			"PatchEntity": [
+				"a080a4889f42c006",
+				{ "RemoveProperty": "ConstantVector1D_01_Value" }
+			]
+		}
 	],
 	"patchVersion": 7
 }

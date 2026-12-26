@@ -2,7 +2,17 @@
 	"factory": "00EF9DB22DE35D85",
 	"blueprint": "00E910C0F204AFA4",
 	"patch": [
-		{ "PatchEntity": ["feedf511f3cb15cd", { "AddProperty": ["Texture2D_01_enab", { "type": "bool", "value": true }] }] },
+		{
+			"PatchEntity": [
+				"feedf511f3cb15cd",
+				{
+					"AddProperty": [
+						"Texture2D_01_enab",
+						{ "type": "bool", "value": true }
+					]
+				}
+			]
+		},
 		{
 			"PatchEntity": [
 				"feedf511f3cb15cd",

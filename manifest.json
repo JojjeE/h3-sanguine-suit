@@ -4,11 +4,15 @@
 	"name": "Sanguine Suit",
 	"description": "Strut your stuff on the catwalk with the latest in fashion. From the Sanguine Paris collection designed and curated by Sebastian Sato comes a bold new suit ensemble with a crisp light to dark gradient. Face paint optional.",
 	"authors": ["Jojje", "sallylikesgore"],
-	"version": "1.2.0",
-	"frameworkVersion": "3.0.0-rc.6",
+	"version": "2.0.0",
+	"frameworkVersion": "3.0.5",
 	"url": "https://github.com/JojjeE/h3-sanguine-suit",
-	"conditions": { "supportedGames": ["h3"] },
-	"data": { "contentFolders": ["base"] },
+	"conditions": {
+		"supportedGames": ["h3"]
+	},
+	"data": {
+		"contentFolders": ["base"]
+	},
 	"options": [
 		{
 			"id": "sanguine-install",
@@ -160,7 +164,9 @@
 			"description": "Use Helmut Kruger-style facepaint.",
 			"defaultValue": false,
 			"image": "facepaint.jpg",
-			"data": { "contentFolders": ["variant/facepaint"] }
+			"data": {
+				"contentFolders": ["variant/facepaint"]
+			}
 		},
 		{
 			"id": "sanguine-fit",
@@ -179,7 +185,9 @@
 					"name": "Slim fit",
 					"description": "Use a slim fit suit.",
 					"image": "slimfit.jpg",
-					"data": { "contentFolders": ["variant/slim_fit"] }
+					"data": {
+						"contentFolders": ["variant/slim_fit"]
+					}
 				}
 			]
 		},
